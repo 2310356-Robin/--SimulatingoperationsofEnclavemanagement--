@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="534.0" prefWidth="666.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="com.example.simulatingoperationsofenclavemanagement.CreateAccountPageController">
+   <children>
+      <Label layoutX="209.0" layoutY="14.0" prefHeight="35.0" prefWidth="182.0" text="Create Account">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="11.0" layoutY="66.0" prefHeight="18.0" prefWidth="88.0" text="Full Name" />
+      <Label layoutX="48.0" layoutY="102.0" text="Email" />
+      <Label layoutX="14.0" layoutY="165.0" prefHeight="18.0" prefWidth="62.0" text="PhoneNo" />
+      <Label layoutX="23.0" layoutY="227.0" text="Address" />
+      <Label layoutX="266.0" layoutY="66.0" text="Gender" />
+      <Label layoutX="253.0" layoutY="102.0" prefHeight="18.0" prefWidth="100.0" text="Date of Birth" />
+      <Label layoutX="258.0" layoutY="156.0" prefHeight="18.0" prefWidth="78.0" text="Password" />
+      <Button layoutX="318.0" layoutY="223.0" mnemonicParsing="false" onAction="#createAccountOA" text="Create Account" />
+      <TextField fx:id="nameTF" layoutX="86.0" layoutY="62.0" />
+      <TextField fx:id="emailTF" layoutX="87.0" layoutY="98.0" />
+      <TextField fx:id="phoneNoTF" layoutX="87.0" layoutY="161.0" />
+      <TextArea fx:id="addressTA" layoutX="85.0" layoutY="207.0" prefHeight="58.0" prefWidth="150.0" />
+      <RadioButton fx:id="maleRB" layoutX="319.0" layoutY="66.0" mnemonicParsing="false" text="Male" />
+      <RadioButton fx:id="femaleRB" layoutX="423.0" layoutY="66.0" mnemonicParsing="false" text="Female" />
+      <RadioButton fx:id="othersRB" layoutX="534.0" layoutY="66.0" mnemonicParsing="false" text="Others" />
+      <DatePicker fx:id="dateOfBirthDP" layoutX="326.0" layoutY="98.0" />
+      <PasswordField fx:id="passwordPF" layoutX="326.0" layoutY="148.0" />
+      <TextArea fx:id="outputTA" editable="false" focusTraversable="false" layoutX="12.0" layoutY="320.0" prefHeight="200.0" prefWidth="645.0" wrapText="true" />
+   </children>
+</AnchorPane>

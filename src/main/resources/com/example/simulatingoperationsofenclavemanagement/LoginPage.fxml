@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="com.example.simulatingoperationsofenclavemanagement.HelloControllerController">
+   <children>
+      <Label layoutX="210.0" layoutY="20.0" text="Login">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="98.0" layoutY="91.0" text="User ID" />
+      <Label layoutX="98.0" layoutY="128.0" text="Password" />
+      <TextField fx:id="UserIDTF" layoutX="151.0" layoutY="87.0" />
+      <PasswordField fx:id="PasswordF" layoutX="152.0" layoutY="124.0" />
+      <Button layoutX="210.0" layoutY="187.0" mnemonicParsing="false" onAction="#LoginON" text="Login" />
+      <Button layoutX="431.0" layoutY="328.0" mnemonicParsing="false" onAction="#CreateAccountON" text="Create Account" />
+   </children>
+   <cursor>
+      <Cursor fx:constant="TEXT" />
+   </cursor>
+</AnchorPane>
